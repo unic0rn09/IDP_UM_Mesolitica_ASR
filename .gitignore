@@ -1,0 +1,11 @@
+venv/
+# Python
+__pycache__/
+*.pyc
+
+# Audio / data
+*.wav
+dataset/audio/
+
+# Logs
+*.log
