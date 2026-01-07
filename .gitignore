@@ -1,0 +1,49 @@
+# =========================
+# Virtual environments
+# =========================
+venv/
+.env
+.venv
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# =========================
+# Python cache / compiled
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+
+# =========================
+# Audio & dataset (IMPORTANT)
+# =========================
+*.wav
+dataset/
+data/
+
+# =========================
+# Logs & outputs
+# =========================
+*.log
+logs/
+runs/
+wandb/
+lightning_logs/
+
+# =========================
+# Jupyter / IDE
+# =========================
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.vs/
+
+# =========================
+# OS junk
+# =========================
+.DS_Store
+Thumbs.db
